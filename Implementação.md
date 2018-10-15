@@ -1,6 +1,6 @@
-# tecnologias utilizadas para o desenvolvimento
+# Tecnologias utilizadas para o desenvolvimento
 
-## Docker compose
+###  Docker compose
 ## Mysql
 ## php 7.1
 ## VUE.js
