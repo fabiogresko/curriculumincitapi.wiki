@@ -1,0 +1,1 @@
+Currículos incit é um sistema que pode ser utilizado por qualquer empresas que possui um site ou um sistema web, pois é um sistema modular que possibilita a captação de currículos conforme os interesses da empresas, também é possível criar um repositório de currículos de possíveis candidatos para uma vaga .
